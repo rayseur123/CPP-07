@@ -6,7 +6,7 @@
 /*   By: njooris <njooris@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/29 13:53:55 by njooris           #+#    #+#             */
-/*   Updated: 2026/01/29 15:43:02 by njooris          ###   ########.fr       */
+/*   Updated: 2026/01/30 10:50:50 by njooris          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,6 +25,7 @@ class	Array
 		Array();
 		Array(unsigned int size);
 		Array(Array const& toCopy);
+		~Array();
 		
 		Array const& 	operator=(Array const& toCopy);
 		T const&		operator[](unsigned int index) const;

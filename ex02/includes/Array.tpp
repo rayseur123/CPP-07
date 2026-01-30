@@ -6,7 +6,7 @@
 /*   By: njooris <njooris@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/29 14:09:13 by njooris           #+#    #+#             */
-/*   Updated: 2026/01/29 15:52:55 by njooris          ###   ########.fr       */
+/*   Updated: 2026/01/30 10:51:53 by njooris          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -40,6 +40,12 @@ Array<T>::Array(Array<T> const& toCopy)
 	{
 		array_[i] = toCopy.array_[i];
 	}
+}
+
+template <typename T>
+Array<T>::~Array()
+{
+	delete[] array_;
 }
 		
 template <typename T>

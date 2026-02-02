@@ -6,7 +6,7 @@
 /*   By: njooris <njooris@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/29 14:09:13 by njooris           #+#    #+#             */
-/*   Updated: 2026/01/30 10:51:53 by njooris          ###   ########.fr       */
+/*   Updated: 2026/01/30 14:11:32 by njooris          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -32,7 +32,7 @@ Array<T>::Array(unsigned int size)
 }
 
 template <typename T>
-Array<T>::Array(Array<T> const& toCopy)
+Array<T>::Array(Array const& toCopy)
 : size_(toCopy.size_)
 {
 	array_ = new T[toCopy.size()];
@@ -49,7 +49,7 @@ Array<T>::~Array()
 }
 		
 template <typename T>
-Array<T> const& Array<T>::operator=(Array<T> const& toCopy)
+Array<T> const& Array<T>::operator=(Array const& toCopy)
 {
 	delete[] array_;
 	array_ = new T[toCopy.size()];
